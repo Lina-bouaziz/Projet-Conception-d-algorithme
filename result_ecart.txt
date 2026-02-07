@@ -1,0 +1,39 @@
+Instance 1 Heuristique 1 : ecart=0, rang=1, total=3
+Instance 1 Heuristique 2 : ecart=0, rang=1, total=3
+>> Instance 1 OK. BestCost = 47115, Time = 0.0000s
+Instance 2 Heuristique 1 : ecart=0, rang=1, total=1
+Instance 2 Heuristique 2 : ecart=0, rang=1, total=1
+>> Instance 2 OK. BestCost = 28044, Time = 0.0000s
+Instance 3 Heuristique 1 : ecart=0, rang=1, total=7
+Instance 3 Heuristique 2 : ecart=0, rang=1, total=7
+>> Instance 3 OK. BestCost = 77616, Time = 0.0002s
+Instance 4 Heuristique 1 : ecart=0, rang=1, total=12
+Instance 4 Heuristique 2 : ecart=0, rang=1, total=12
+>> Instance 4 OK. BestCost = 16995, Time = 0.0001s
+Instance 5 Heuristique 1 : ecart=0, rang=1, total=4
+Instance 5 Heuristique 2 : ecart=0, rang=1, total=4
+>> Instance 5 OK. BestCost = 14463, Time = 0.0002s
+Instance 6 Heuristique 1 : ecart=0, rang=1, total=13
+Instance 6 Heuristique 2 : ecart=0, rang=1, total=13
+>> Instance 6 OK. BestCost = 11625, Time = 0.0011s
+Instance 7 Heuristique 1 : ecart=0, rang=1, total=18
+Instance 7 Heuristique 2 : ecart=0, rang=1, total=18
+>> Instance 7 OK. BestCost = 13930, Time = 0.0019s
+Instance 8 Heuristique 1 : ecart=0, rang=1, total=22
+Instance 8 Heuristique 2 : ecart=0, rang=1, total=22
+>> Instance 8 OK. BestCost = 128457, Time = 0.0039s
+Instance 9 Heuristique 1 : ecart=0, rang=1, total=20
+Instance 9 Heuristique 2 : ecart=0, rang=1, total=20
+>> Instance 9 OK. BestCost = 57988, Time = 0.0229s
+Instance 10 Heuristique 1 : ecart=0, rang=1, total=29
+Instance 10 Heuristique 2 : ecart=0, rang=1, total=29
+>> Instance 10 OK. BestCost = 31722, Time = 0.0062s
+Instance 11 Heuristique 1 : ecart=0, rang=1, total=71
+Instance 11 Heuristique 2 : ecart=0, rang=1, total=71
+>> Instance 11 OK. BestCost = 42524, Time = 0.1747s
+Instance 12 Heuristique 1 : ecart=0, rang=1, total=23
+Instance 12 Heuristique 2 : ecart=0, rang=1, total=23
+>> Instance 12 OK. BestCost = 49300, Time = 0.0835s
+Instance 13 Heuristique 1 : ecart=0, rang=1, total=65
+Instance 13 Heuristique 2 : ecart=0, rang=1, total=65
+>> Instance 13 OK. BestCost = 24692, Time = 0.0469s
